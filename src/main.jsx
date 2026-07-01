@@ -41,8 +41,12 @@ function App() {
       <section id="about" className="section">
         <h2>About Me</h2>
         <p>
-          I am a web developer focused on building fast, beautiful, and easy-to-use
-          websites. I enjoy turning ideas into real projects.enjoy solving real-world problems through clean code, continuous learning, and innovative software solutions.
+          I am an enthusiastic web developer with a passion for creating modern, high-performance, and accessible web applications. My focus is on developing websites and applications that are fast, visually appealing, and easy to use.
+
+I enjoy solving real-world challenges by writing clean, efficient, and scalable code while continuously learning new technologies and industry best practices. I have experience working with Java, JavaScript, React, Node.js, HTML, CSS, MySQL, Git, and GitHub, and I am currently expanding my expertise in Spring Boot and backend development.
+
+I believe every project is an opportunity to learn, innovate, and improve. I value collaboration, attention to detail, and writing maintainable code that delivers long-term value. My ambition is to contribute to impactful software projects, grow as a developer, and build technology that improves people's lives.
+
         </p>
       </section>
 
@@ -73,6 +77,7 @@ function App() {
         <p>Email: ritik.singh.katheria.com</p>
         <p>GitHub: https://github.com/Ritik18-singh</p>
         <p>LinkedIn: https://linkedin.com/in/ritik18-singh</p>
+        <p>7048823289</p>
       </section>
     </main>
   );
